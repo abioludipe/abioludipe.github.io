@@ -1,20 +1,342 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Abimbola | Data Engineering and AI Automation</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abimbola Oludipe | AI Automation & Data Engineer</title>
+  <meta name="description" content="I build reliable n8n and AI automations for growing businesses, backed by 10 years in data and production data engineering at Ocado Technology." />
+
+  <!-- Social share preview (LinkedIn, WhatsApp, etc.) -->
+  <meta property="og:title" content="Abimbola Oludipe | AI Automation & Data Engineer" />
+  <meta property="og:description" content="n8n and AI automations that save hours every week and keep running after handover." />
+  <meta property="og:type" content="website" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
 </head>
-<body style="font-family: Arial, sans-serif; max-width: 640px; margin: 40px auto; padding: 0 16px;">
-  <h1>Abimbola</h1>
-  <p>Data engineer in London building AI automation with n8n, Python and SQL.</p>
-  <h2>Portfolio projects</h2>
-  <ul>
-    <li>AI inbox triage assistant</li>
-    <li>Invoice and document processing pipeline</li>
-    <li>Company documents chatbot with citations</li>
-    <li>Automated KPI reporting and alerts</li>
-  </ul>
-  <p><a href="https://github.com/abioludipe">GitHub</a></p>
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a href="#top" class="nav__logo">AO<span>.</span></a>
+      <button class="nav__toggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav__links">
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#process">Process</a>
+        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="btn btn--small">Let's talk</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__text reveal">
+          <p class="eyebrow">AI Automation &amp; Data Engineer · London, UK</p>
+          <h1>I build AI automations that <span class="highlight">run like production systems.</span></h1>
+          <p class="hero__lead">
+            I help growing businesses stop losing hours to repetitive work, using n8n, AI agents and clean data pipelines.
+            Built with the same engineering discipline I used to run production data platforms at Ocado Technology,
+            so your automations keep working long after handover.
+          </p>
+          <div class="hero__cta">
+            <a href="#contact" class="btn">Book a free 20-minute call</a>
+            <a href="#work" class="btn btn--ghost">See my work →</a>
+          </div>
+          <ul class="hero__tags">
+            <li>n8n</li><li>AI agents</li><li>OpenAI / LLMs</li><li>Python</li><li>SQL</li><li>APIs &amp; webhooks</li>
+          </ul>
+        </div>
+
+        <!-- Visual: a mini "workflow" card -->
+        <div class="hero__visual reveal" aria-hidden="true">
+          <div class="flow">
+            <div class="flow__node"><span class="dot dot--blue"></span>New email arrives</div>
+            <div class="flow__line"></div>
+            <div class="flow__node"><span class="dot dot--amber"></span>AI classifies + scores</div>
+            <div class="flow__line"></div>
+            <div class="flow__split">
+              <div class="flow__node flow__node--sm"><span class="dot dot--green"></span>Draft reply</div>
+              <div class="flow__node flow__node--sm"><span class="dot dot--green"></span>Update CRM</div>
+            </div>
+            <div class="flow__line"></div>
+            <div class="flow__node flow__node--done">✓ Done in 8 seconds. Logged and monitored.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROOF STRIP ============ -->
+    <section class="stats">
+      <div class="container stats__grid">
+        <div class="stat reveal"><strong>10 yrs</strong><span>working with business data</span></div>
+        <div class="stat reveal"><strong>90%</strong><span>fewer data-related service credits at Ocado</span></div>
+        <div class="stat reveal"><strong>60%</strong><span>faster incident resolution through monitoring</span></div>
+        <div class="stat reveal"><strong>~8 hrs</strong><span>manual reporting saved per week on a pipeline project</span></div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">What I solve</p>
+          <h2>Problems I take off your plate</h2>
+          <p class="section__intro">Most businesses don't need "more AI". They need the leaks fixed: slow replies, manual admin and numbers nobody trusts.</p>
+        </div>
+
+        <div class="cards">
+          <article class="card reveal">
+            <div class="card__icon">⚡</div>
+            <h3>Slow replies to leads</h3>
+            <p>Enquiries get an instant, personalised reply. Leads are qualified, calls booked and your CRM updated automatically.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon">📥</div>
+            <h3>Inbox &amp; admin overload</h3>
+            <p>AI sorts email, drafts replies for your approval, chases people and handles data entry between your tools.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon">🧾</div>
+            <h3>Manual document handling</h3>
+            <p>Invoices, receipts and forms are read by AI, validated, and sent to the right system. Exceptions are flagged for a human.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon">💬</div>
+            <h3>Knowledge stuck in documents</h3>
+            <p>AI assistants that answer staff or customer questions from your own documents, with sources cited.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon">📊</div>
+            <h3>No clear view of the numbers</h3>
+            <p>Automated pipelines from Stripe, Shopify, CRMs and spreadsheets into dashboards, with AI-written weekly summaries and alerts.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon">🛠️</div>
+            <h3>Automations that keep breaking</h3>
+            <p>I rebuild fragile Zapier, Make or n8n setups with proper error handling, logging and monitoring.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WORK / PORTFOLIO ============ -->
+    <section class="section section--alt" id="work">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Portfolio</p>
+          <h2>Selected work</h2>
+          <p class="section__intro">AI automation builds and data engineering projects. Each automation ships with error alerts, logging and documentation.</p>
+        </div>
+
+        <div class="filters reveal" role="tablist">
+          <button class="filter is-active" data-filter="all">All</button>
+          <button class="filter" data-filter="automation">AI Automation</button>
+          <button class="filter" data-filter="data">Data Engineering</button>
+        </div>
+
+        <!-- Projects are generated from js/projects.js. Edit that file to add or change projects. -->
+        <div class="projects" id="projects"></div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">How I work</p>
+          <h2>From messy process to reliable automation</h2>
+        </div>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__num">01</span>
+            <h3>Discovery</h3>
+            <p>A free 20-minute call. We map how the work happens today and find where time or money is leaking.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">02</span>
+            <h3>Build</h3>
+            <p>I build in <strong>your</strong> n8n account and tools, so you own everything: workflows, data and credentials.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">03</span>
+            <h3>Test &amp; hand over</h3>
+            <p>Tested against real scenarios, then handed over with documentation and a short video walkthrough.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">04</span>
+            <h3>Support</h3>
+            <p>Optional monthly retainer for monitoring, fixes and new improvements as your business grows.</p>
+          </li>
+        </ol>
+        <div class="promise reveal">
+          <h3>Why clients trust my builds</h3>
+          <ul>
+            <li>Error alerts on every workflow, so nothing fails silently</li>
+            <li>Human approval before AI sends anything important</li>
+            <li>Your data stays in your accounts (UK GDPR-minded)</li>
+            <li>Clear documentation, so any developer can pick it up</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section section--alt" id="experience">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Background</p>
+          <h2>Experience</h2>
+          <p class="section__intro">A decade of turning messy business data into reliable, automated systems, from banking to one of the UK's leading tech businesses.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="job reveal">
+            <div class="job__meta"><span class="job__date">Jun 2025 – Present</span></div>
+            <div class="job__body">
+              <h3>Freelance AI Automation &amp; Data Engineer</h3>
+              <p class="job__org">Independent</p>
+              <ul>
+                <li>Building n8n and AI automations for lead response, inbox triage, document processing and reporting.</li>
+                <li>Delivered an ELT pipeline from a REST API into AWS S3 and Redshift with Airflow and Tableau KPIs, saving ~8 hours of manual reporting a week.</li>
+                <li>Audited and refactored a legacy warehouse: removed duplicate pipelines, added dbt freshness tests and documentation, and cut infrastructure costs by ~30%.</li>
+                <li>Replaced manual CSV processes with Python workflows that consolidate several operational tools into one reporting layer.</li>
+                <li>Set up automated data quality monitoring (Great Expectations) with alerts on SLA-impacting failures.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="job reveal">
+            <div class="job__meta"><span class="job__date">Mar 2023 – Jun 2025</span></div>
+            <div class="job__body">
+              <h3>Data Engineer</h3>
+              <p class="job__org">Ocado Technology</p>
+              <ul>
+                <li>Owned end-to-end ELT pipelines on GCP (dbt, Airflow, SQL) as the sole engineer accountable for reliability and SLAs.</li>
+                <li>Cut data-related service credits by 90% through pipeline hardening, automated testing and quality controls.</li>
+                <li>Cut processing time by 35% through incremental model redesign and query tuning.</li>
+                <li>Cut time-to-resolution by 60% with SQL and Looker monitoring and incident triage views.</li>
+                <li>Reduced ad-hoc data requests by 40% with self-service, well-governed data marts.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="job reveal">
+            <div class="job__meta"><span class="job__date">Aug 2022 – Mar 2023</span></div>
+            <div class="job__body">
+              <h3>Technical Business Analyst (Data Engineering)</h3>
+              <p class="job__org">Ocado Technology</p>
+              <ul>
+                <li>Halved the critical issue backlog by turning operational data into repeatable analysis frameworks.</li>
+                <li>Built log extraction and transformation pipelines for root-cause analysis of platform incidents.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="job reveal">
+            <div class="job__meta"><span class="job__date">Dec 2021 – Jul 2022</span></div>
+            <div class="job__body">
+              <h3>Senior Data Analyst</h3>
+              <p class="job__org">Union Bank Plc</p>
+              <ul>
+                <li>Built production data pipelines for segmentation, forecasting and performance monitoring in a regulated environment.</li>
+                <li>Supported financial reconciliation and regulatory reporting datasets for compliance and audit.</li>
+                <li>Customer clustering pipelines improved retention by 10% and marketing ROI by 15%. Forecasting reached ~90% accuracy.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="job reveal">
+            <div class="job__meta"><span class="job__date">Nov 2016 – Nov 2021</span></div>
+            <div class="job__body">
+              <h3>Data Analyst</h3>
+              <p class="job__org">Unity Bank Plc</p>
+              <ul>
+                <li>Built and maintained core datasets and dashboards for reporting, performance monitoring and customer analytics.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS + ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container about">
+        <div class="about__text reveal">
+          <p class="eyebrow">About me</p>
+          <h2>Hi, I'm Abimbola.</h2>
+          <p>
+            I've spent 10 years making business data work harder: first in banking, where accuracy and compliance
+            weren't optional, then at Ocado Technology, where I kept production data pipelines running for teams who
+            depended on them every day.
+          </p>
+          <p>
+            Now I bring that same mindset to AI automation. Plenty of people can connect two apps together.
+            What I care about is what happens on day 90: does it still work, does anyone notice when it doesn't,
+            and can your team trust the numbers? That's the difference between a demo and a system.
+          </p>
+          <p>I work with clients in the UK and worldwide, remotely.</p>
+          <a href="assets/Abimbola_Oludipe_CV.pdf" class="btn btn--ghost" target="_blank" rel="noopener">Download my CV</a>
+        </div>
+
+        <div class="skills reveal">
+          <div class="skills__group">
+            <h4>Automation &amp; AI</h4>
+            <ul><li>n8n</li><li>AI agents</li><li>OpenAI / Anthropic APIs</li><li>RAG chatbots</li><li>Prompt design</li><li>Zapier / Make</li><li>APIs &amp; webhooks</li></ul>
+          </div>
+          <div class="skills__group">
+            <h4>Data engineering</h4>
+            <ul><li>Python</li><li>SQL</li><li>dbt</li><li>Airflow</li><li>ETL / ELT</li><li>Dimensional modelling</li><li>Great Expectations</li></ul>
+          </div>
+          <div class="skills__group">
+            <h4>Cloud &amp; infrastructure</h4>
+            <ul><li>GCP / BigQuery</li><li>AWS (S3, Redshift)</li><li>Docker</li><li>Terraform</li><li>Git</li></ul>
+          </div>
+          <div class="skills__group">
+            <h4>Reporting &amp; BI</h4>
+            <ul><li>Looker / Looker Studio</li><li>Tableau</li><li>Power BI</li><li>Monitoring &amp; SLAs</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="container contact__inner reveal">
+        <h2>Got a process that eats your team's week?</h2>
+        <p>Tell me about it. In a free 20-minute call I'll map it with you and suggest the one automation that would save you the most time. No obligation.</p>
+        <div class="contact__actions">
+          <a href="mailto:ao.oludipe@gmail.com?subject=Automation%20enquiry" class="btn">Email me</a>
+          <a href="https://www.linkedin.com/in/abimbola-oludipe1990/" class="btn btn--ghost" target="_blank" rel="noopener">Connect on LinkedIn</a>
+          <!-- Add your Upwork profile link here when ready: -->
+          <!-- <a href="YOUR_UPWORK_LINK" class="btn btn--ghost" target="_blank" rel="noopener">Hire me on Upwork</a> -->
+        </div>
+        <p class="contact__email">ao.oludipe@gmail.com</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> Abimbola Oludipe · AI Automation &amp; Data Engineering</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/projects.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
